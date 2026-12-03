@@ -124,12 +124,11 @@ h1 h2 h3 {
 }
 
 .btn {
-    background-color: #1f5fa8;
+    background-image: linear-gradient(135deg, #2563eb, #1d4ed8);
+    /* primary → slightly darker */
     color: white;
-    font-family: inherit;
-    font-size: 1rem;
-    border: none;
-    cursor: pointer;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
 }
 
 .btn-secondary {
@@ -142,8 +141,12 @@ h1 h2 h3 {
 }
 
 #contact {
-    background-color: #e8eef6;
-}
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+        url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    }
 
 nav a {
     font-weight: 600;
@@ -326,4 +329,56 @@ tbody tr:nth-child(even) {
 
  ul {
      list-style-type: square;
+ }
+
+ /* ---------- Header ---------- */
+ header {
+     background-image: url("../images/pattern.png"),
+         linear-gradient(135deg,#460c0c, #a05050);
+     color: white;
+ }
+ header h1 {
+     color: white;
+ }
+
+ header .tagline {
+     color: rgba(255, 255, 255, 0.85);
+ }
+
+ header nav a:link,
+ header nav a:visited {
+     color: white;
+     border-color: rgba(255, 255, 255, 0.6);
+ }
+
+ header nav a:hover {
+     background-color: rgba(255, 255, 255, 0.15);
+ }
+
+ header .btn {
+     background-color: hsl(37, 91%, 55%);
+     color: #22313f;
+ }
+ header .btn {
+     background-color: orange;
+     background-image: none;
+ }
+ aside {
+     background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+ }
+
+ footer {
+     background-color: #22313f;
+     color: rgba(255, 255, 255, 0.8);
+ }
+
+ dialog::backdrop {
+     background-color: rgba(11, 45, 85, 0.6);
+ }
+ .card img {
+     opacity: 0.85;
+ }
+
+ .card:hover img {
+     opacity: 1;
  }
