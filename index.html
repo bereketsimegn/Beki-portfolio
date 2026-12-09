@@ -14,7 +14,7 @@
     <link rel="icon" href="images/favicon.jpg" type="image/jpeg">
 </head>
 <body>
-    <header>
+    <header id="top">
         <canvas id="logo" width="120" height="120">Bereket Simegn logo</canvas>
  <h1>Bereket Simegn</h1>
  
@@ -32,16 +32,18 @@
              onclick="document.getElementById('hireDialog').close()">Close
     </button>                                                                        
  </dialog>
-  <nav>
-    <a href="#about">About me</a> 
-    <a href="#skills">Skills</a> 
-    <a href="#projects">Projects</a> 
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a> 
-    <a href="projects.html">All Projects</a>
-  </nav>
+  
   </header>
 
+
+<nav>
+    <a href="#about">About me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+    <a href="projects.html">All Projects</a>
+</nav>
 
   <main>
 
@@ -142,7 +144,7 @@ JavaScript, I build the structure of my websites using <abbr title="HyperText Ma
 
  <section id="projects">
  <h2>Projects</h2>
-    <h3>Simple calculator</h3>
+    <h3>Simple calculator<span class="badge">New</span></h3>
     <img src="images/project-calculator.jpg" alt="Simple Calculator" width="200" height="200">
     <p>A simple calculator that can perform addition, subtraction, multiplication, and division.</p>
     <h3>Blood bank management system</h3>
@@ -398,6 +400,8 @@ int main() {
      c.fillText("JavaScript", 188, 145);
      c.fillText("C++", 263, 145);
 </script>
+
+<a href="#top" class="back-to-top">Back to Top</a>
             
  <footer>
     <p>&copy; 2026 Bereket Simegn. All rights reserved.</p>

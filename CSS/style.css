@@ -256,7 +256,9 @@ tbody tr:nth-child(even) {
     border: 2px solid #1f5fa8;
  }
  nav a:hover {
-    background-color: #d78c84;
+        position: relative;
+        top: -3px;
+        background-color: #e3d0ce;
  }
  label[for^="lvl"] {
      display: inline-block;
@@ -401,8 +403,63 @@ tbody tr:nth-child(even) {
     padding: 1rem;
     overflow: auto;
  }
- .player {
-    float: left;
-    width: 60%;
-    margin:  1rem 1rem 1.5rem 1.5rem;
+
+ audio {
+     float: right;
+     margin: 0 0 10px 20px;
+ }
+
+
+ body>nav {
+     position: sticky;
+     top: 0;
+     background-color: #68977b;
+     text-align: center;
+     padding: 0.5rem;
+ }
+ a.back-to-top {
+     position: fixed;
+     bottom: 1.5rem;
+     right: 1.5rem;
+     background-color: hsl(37, 91%, 55%);
+     color: #22313f;
+     padding: 0.5rem 1rem;
+     font-weight: 600;
+ }
+ .card {
+    position: relative;
+ }
+
+ .badge {
+     position: absolute;
+     top: 0.75rem;
+     right: 0.75rem;
+     background-color: hsl(37, 91%, 55%);
+     color: #22313f;
+     font-size: 0.75rem;
+     padding: 0.2rem 0.6rem;
+     border-radius: 1rem;
+ }
+ body>nav {
+     z-index: 100;
+ }
+
+ a.back-to-top {
+     z-index: 100;
+ }
+ .thanks-page {
+     position: relative;
+     min-height: 60vh;
+ }
+ .thanks-box {
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     width: 90%;
+     max-width: 420px;
+     padding: 2rem;
+     background-color: white;
+     border: 1px solid #d5dde8;
+     text-align: center;
  }
