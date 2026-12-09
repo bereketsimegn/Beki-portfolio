@@ -653,12 +653,12 @@ fieldset {
                     :root {
                         --primary: #6ea8ff;
                         /* lighter blue reads better on dark */
-                        --text: #e4e9f0;
+                        --text: #e0e0e0;
                         --muted: #a9b6c6;
-                        --bg: #0f1722;
+                        --bg: #324259;
                         --surface: #1b2635;
-                        --border: #2c3a4d;
-                        --overlay: rgba(15, 23, 34, 0.9);
+                        --border: #0c62db99;
+                        --overlay: rgba(40, 61, 91, 0.9);
                             --glow: #3a2e17;
                         }
                         
@@ -683,3 +683,90 @@ fieldset {
                                                                                                         justify-content: center;
                                                                                                     }
                                                                                                 }
+        .btn,
+            nav a {
+                transition: background-color 0.3s ease;
+            }
+            .card img {
+                    transition: opacity 0.3s ease;
+                }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+    
+        @media (hover: hover) {
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 20px rgba(114, 63, 63, 0.534);
+                /* x y blur colour */
+            }
+        }
+  @keyframes fadeUp {
+      from {
+          opacity: 0;
+          transform: translateY(30px);
+      }
+
+      to {
+          opacity: 1;
+          transform: translateY(0);
+      }
+  }
+
+  .hero-text {
+      animation: fadeUp 0.8s ease-out 0.2s both;
+  }
+  @keyframes spin {
+      from {
+          transform: rotate(0deg);
+      }
+
+      to {
+          transform: rotate(360deg);
+      }
+  }
+
+  #logo {
+      animation: spin 1s ease-out;
+  }
+
+@keyframes pulse {
+      0% {
+          transform: scale(1);
+      }
+
+      50% {
+          transform: scale(1.15);
+      }
+
+      100% {
+          transform: scale(1);
+      }
+  }
+
+  .badge {
+      animation: pulse 1.5s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+      * {
+          animation: none !important;
+          transition: none !important;
+      }
+  }
+  @keyframes bounce {
+      0% {
+          transform: translateY(0);
+      }
+
+      50% {
+          transform: translateY(-8px);
+      }
+
+      100% {
+          transform: translateY(0);
+      }
+  }
+
+a.back-to-top:hover {
+    animation: bounce 0.6s ease-in-out infinite alternate;
+}
