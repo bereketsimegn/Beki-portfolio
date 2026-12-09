@@ -334,7 +334,7 @@ tbody tr:nth-child(even) {
  /* ---------- Header ---------- */
  header {
      background-image: url("../images/pattern.png"),
-         linear-gradient(135deg,#460c0c, #a05050);
+         linear-gradient(135deg,#ac9e9e, #220101);
      color: white;
  }
  header h1 {
@@ -381,4 +381,28 @@ tbody tr:nth-child(even) {
 
  .card:hover img {
      opacity: 1;
+ }
+
+ .screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+ }
+ .card h3,
+ .card details {
+    clear: both;
+ }
+ .card {
+     overflow: auto;
+ }
+ pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+ }
+ .player {
+    float: left;
+    width: 60%;
+    margin:  1rem 1rem 1.5rem 1.5rem;
  }
