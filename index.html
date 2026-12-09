@@ -16,9 +16,12 @@
 <body>
     <header id="top">
         <canvas id="logo" width="120" height="120">Bereket Simegn logo</canvas>
- <h1>Bereket Simegn</h1>
+
  
    <img src="images/profile.jpg" alt="Profile picture of Bereket Simegn" title="Bereket Simegn" width="200" height="300">
+   <div class="hero-text">
+        <h1>Bereket Simegn</h1>
+   
  <p class="tagline">A software engineering student, Web developer and problem solver</p>
  <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
  <br><br>
@@ -32,7 +35,7 @@
              onclick="document.getElementById('hireDialog').close()">Close
     </button>                                                                        
  </dialog>
-  
+</div>
   </header>
 
 
@@ -121,22 +124,23 @@ JavaScript, I build the structure of my websites using <abbr title="HyperText Ma
 </dl>
 
 <h3>Skill Levels</h3>
-<p>
+<p class="skill-level">
     <label for="lvl-html">HTML</label>
     <meter id="lvl-html" value="0.7" min="0" max="1">80%</meter>
 </p>
-<p>
+<p class="skill-level">
     <label for="lvl-css">CSS</label>
     <meter id="lvl-css" value="0.5" min="0" max="1">90%</meter>
 </p>
-<p>
+<p class="skill-level">
     <label for="lvl-js">JavaScript</label>
     <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.8" optimum="1">50%</meter>
 </p>
-<p>
+<p class="skill-level">
     <label for="lvl-cpp">C++</label>
     <meter id="lvl-cpp" value="0.8" min="0" max="1">80%</meter>
 </p>
+
 <canvas id="skillschart" width="300" height="150">Bar chart of my skill level</canvas>
 
 </section>
@@ -250,14 +254,16 @@ int main() {
 <section id="contact">
    <h2>Contact</h2>
 <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+<div class="contact-links">
 <p>Email: <a href="mailto:bereketsimegn@gmail.com">bereketsimegn@gmail.com</a></p>
-<a href="tel:+251941722394">+251&nbsp;941&nbsp;722&nbsp;394</a>
 <p>GitHub: <a href="https://github.com/bereketsimegn">github.com/bereketsimegn</a></p>
 <p>LinkedIn: <a href="https://www.linkedin.com/in/bereket-simegn-103190448">linkedin.com/in/bereket-simegn-103190448</a></p>
+<a href="tel:+251941722394">+251&nbsp;941&nbsp;722&nbsp;394</a>
 <p><a href="file/cv.pdf" download class="cv-button">
     Download My CV
 </a>
 </p>
+</div>
 
 
 <h3>Connect with me</h3>
