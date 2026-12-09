@@ -3,12 +3,36 @@
    ========================================== */
 
 /* Palette
-   Primary  #1f5fa8   (blue, same as the logo)
+   Primary  var(--primary)   (blue, same as the logo)
    Dark     #22313f   (text)
-   Accent   hsl(37, 91%, 55%)   (orange)
-   Light    #f4f6f9   (page background)
+   Accent   var(--accent)   (orange)
+   Light    var(--bg)   (page background)
 */
+:root {
+    --primary: #2e7d32;
+    --primary-dark: #0b2d55;
+    --accent: hsl(37, 91%, 55%);
+    --text: #22313f;
+    --muted: #5a6b7d;
+    --bg: #f4f6f9;
+    --surface: rgb(170, 215, 241);
+    --border: #526785;
+    --overlay: rgba(255, 255, 255, 0.88);
+    --glow: #fff3dc;
+    --space: 1rem;
+}
+:root {
+    --primary: var(--primary);
+}
 
+h2 {
+    color: var(--primary);
+}
+
+.badge {
+    color: var(--badge-text, white);
+    --accent: #b03a2e;
+}
 
 * {
     box-sizing: border-box;
@@ -21,7 +45,7 @@ body {
 main {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 var(--space);
 }
 
 header {
@@ -51,7 +75,7 @@ h2 {
 }
 
 h3 {
-    color: hsl(212, 69%, 39%);
+    color: var(--primary);
 }
 
 mark {
@@ -76,8 +100,8 @@ h3 {
 }
 
 body {
-    background-color: #f4f6f9;
-    color: #22313f;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -96,7 +120,7 @@ h2 {
 }
 
 a {
-    color: #1f5fa8;
+    color: var(--primary);
     text-decoration: none;
 }
 
@@ -119,8 +143,9 @@ h1 h2 h3 {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+    color: var(--muted);
     letter-spacing: 1px;
+    background-color: var(--surface);
 }
 
 .btn {
@@ -128,7 +153,7 @@ h1 h2 h3 {
     /* primary → slightly darker */
     color: white;
     padding: 0.6rem 1.2rem;
-    border-radius: 6px;
+    border-radius: var(--radius);
 }
 
 .btn-secondary {
@@ -136,25 +161,28 @@ h1 h2 h3 {
 }
 
 .card {
-    background-color: white;
+    background-color: var(--surface);
     border-left: 4px;
+    border-radius: var(--radius);
 }
 
 #contact {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(var(--overlay)),
         url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+    border-radius: var(--radius);
     }
 
 nav a {
+    color: black;
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
 }
 .card > p {
-color: #5a6b7d;
+color: var(--muted);
 }
 h2 + p {
     font-size: 1.1rem;
@@ -169,7 +197,7 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
 }
@@ -198,7 +226,7 @@ a[download]::before {
 
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: var(--accent);
 }
 
 h2+p::first-line {
@@ -206,10 +234,10 @@ h2+p::first-line {
 }
 
 a:link {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 a:visited {
-    color: #6a3fa0;
+    color: #000000;
 }
 a:hover {
     color: hsl (37, 91%, 45%);
@@ -250,10 +278,12 @@ tbody tr:nth-child(even) {
     border-radius: 50%;
  }
  nav a {
+    color: black;
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
+    
  }
  nav a:hover {
         position: relative;
@@ -267,18 +297,19 @@ tbody tr:nth-child(even) {
 
  section,
  aside {
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     margin: 2rem 0;
     padding: 1.5rem;
  }
  aside {
-    border: 1px solid #d5dde8;
-    border-left: 6px solid hsl(37, 91%, 55%);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--accent);
  }
  .card {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
  }
 
  .card img,
@@ -300,7 +331,9 @@ tbody tr:nth-child(even) {
  fieldset {
      margin: 0 0 1rem;
      padding: 1rem;
-     border: 2px solid #d5dde8;
+     border: 2px solid var(--border);
+     background-color: var(--surface);
+     color: var(--text);
  }
 
  input[type="text"],
@@ -315,12 +348,12 @@ tbody tr:nth-child(even) {
  table {
      border-collapse: collapse;
      margin: 1rem 0;
-     background-color: white;
+     background-color: var(--surface);
  }
 
  th,
  td {
-     border: 1px solid #c5d0de;
+     border: 1px solid var(--border);
      padding: 0.5rem 0.75rem;
  }
 
@@ -349,7 +382,7 @@ tbody tr:nth-child(even) {
 
  header nav a:link,
  header nav a:visited {
-     color: white;
+    color: #000000;
      border-color: rgba(255, 255, 255, 0.6);
  }
 
@@ -358,7 +391,7 @@ tbody tr:nth-child(even) {
  }
 
  header .btn {
-     background-color: hsl(37, 91%, 55%);
+     background-color: var(--accent);
      color: #22313f;
  }
  header .btn {
@@ -366,8 +399,9 @@ tbody tr:nth-child(even) {
      background-image: none;
  }
  aside {
-     background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
- }
+     background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
+    }
+ 
 
  footer {
      background-color: #22313f;
@@ -413,7 +447,7 @@ tbody tr:nth-child(even) {
  body>nav {
      position: sticky;
      top: 0;
-     background-color: #68977b;
+     background-color: #7b5e3d;
      text-align: center;
      padding: 0.5rem;
  }
@@ -421,7 +455,7 @@ tbody tr:nth-child(even) {
      position: fixed;
      bottom: 1.5rem;
      right: 1.5rem;
-     background-color: hsl(37, 91%, 55%);
+     background-color: var(--accent);
      color: #22313f;
      padding: 0.5rem 1rem;
      font-weight: 600;
@@ -434,7 +468,7 @@ tbody tr:nth-child(even) {
      position: absolute;
      top: 0.75rem;
      right: 0.75rem;
-     background-color: hsl(37, 91%, 55%);
+     background-color: var(--accent);
      color: #22313f;
      font-size: 0.75rem;
      padding: 0.2rem 0.6rem;
@@ -445,6 +479,7 @@ tbody tr:nth-child(even) {
  }
 
  a.back-to-top {
+
      z-index: 100;
  }
  .thanks-page {
@@ -459,9 +494,10 @@ tbody tr:nth-child(even) {
      width: 90%;
      max-width: 420px;
      padding: 2rem;
-     background-color: white;
-     border: 1px solid #d5dde8;
+     background-color: var(--surface);
+     border: 1px solid var(--border);
      text-align: center;
+    border-radius: var(--radius);
  }
  header {
      display: flex;
@@ -509,8 +545,9 @@ footer p {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
 .skill-level {
     display: flex;
