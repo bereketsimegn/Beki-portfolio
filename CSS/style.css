@@ -651,15 +651,15 @@ fieldset {
                         }
                 @media (prefers-color-scheme: dark) {
                     :root {
-                        --primary: #6ea8ff;
+                        --primary: #293446;
                         /* lighter blue reads better on dark */
-                        --text: #e0e0e0;
-                        --muted: #a9b6c6;
-                        --bg: #324259;
-                        --surface: #1b2635;
-                        --border: #0c62db99;
+                        --text: #e0c4c4;
+                        --muted: #1c395d;
+                        --bg: #374483bd;
+                        --surface: #6e392c;
+                        --border: #10121399;
                         --overlay: rgba(40, 61, 91, 0.9);
-                            --glow: #3a2e17;
+                            --glow: #6e5322;
                         }
                         
                         mark {
